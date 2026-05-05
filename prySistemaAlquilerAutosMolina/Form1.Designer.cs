@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
             this.vehiculosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.choferToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -56,7 +57,8 @@
             this.flotaToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Size = new System.Drawing.Size(892, 49);
+            this.menuStrip1.Padding = new System.Windows.Forms.Padding(4, 2, 0, 2);
+            this.menuStrip1.Size = new System.Drawing.Size(721, 40);
             this.menuStrip1.TabIndex = 1;
             this.menuStrip1.Text = "menuStrip1";
             // 
@@ -64,7 +66,7 @@
             // 
             this.vehiculosToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.vehiculosToolStripMenuItem.Name = "vehiculosToolStripMenuItem";
-            this.vehiculosToolStripMenuItem.Size = new System.Drawing.Size(212, 45);
+            this.vehiculosToolStripMenuItem.Size = new System.Drawing.Size(173, 36);
             this.vehiculosToolStripMenuItem.Text = "Vehiculos (1)";
             this.vehiculosToolStripMenuItem.Click += new System.EventHandler(this.vehiculosToolStripMenuItem_Click);
             // 
@@ -72,7 +74,7 @@
             // 
             this.choferToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.choferToolStripMenuItem.Name = "choferToolStripMenuItem";
-            this.choferToolStripMenuItem.Size = new System.Drawing.Size(166, 45);
+            this.choferToolStripMenuItem.Size = new System.Drawing.Size(134, 36);
             this.choferToolStripMenuItem.Text = "Chofer(2)";
             this.choferToolStripMenuItem.Click += new System.EventHandler(this.choferToolStripMenuItem_Click);
             // 
@@ -80,7 +82,7 @@
             // 
             this.aquilerToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.aquilerToolStripMenuItem.Name = "aquilerToolStripMenuItem";
-            this.aquilerToolStripMenuItem.Size = new System.Drawing.Size(175, 45);
+            this.aquilerToolStripMenuItem.Size = new System.Drawing.Size(142, 36);
             this.aquilerToolStripMenuItem.Text = "Aquiler(3)";
             this.aquilerToolStripMenuItem.Click += new System.EventHandler(this.aquilerToolStripMenuItem_Click);
             // 
@@ -88,7 +90,7 @@
             // 
             this.cobrosToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cobrosToolStripMenuItem.Name = "cobrosToolStripMenuItem";
-            this.cobrosToolStripMenuItem.Size = new System.Drawing.Size(170, 45);
+            this.cobrosToolStripMenuItem.Size = new System.Drawing.Size(139, 36);
             this.cobrosToolStripMenuItem.Text = "Cobros(3)";
             this.cobrosToolStripMenuItem.Click += new System.EventHandler(this.cobrosToolStripMenuItem_Click);
             // 
@@ -96,7 +98,7 @@
             // 
             this.flotaToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.flotaToolStripMenuItem.Name = "flotaToolStripMenuItem";
-            this.flotaToolStripMenuItem.Size = new System.Drawing.Size(142, 45);
+            this.flotaToolStripMenuItem.Size = new System.Drawing.Size(114, 36);
             this.flotaToolStripMenuItem.Text = "Flota(4)";
             this.flotaToolStripMenuItem.Click += new System.EventHandler(this.flotaToolStripMenuItem_Click);
             // 
@@ -104,9 +106,10 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Mongolian Baiti", 25.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(153, 117);
+            this.label1.Location = new System.Drawing.Point(133, 90);
+            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(539, 46);
+            this.label1.Size = new System.Drawing.Size(437, 37);
             this.label1.TabIndex = 2;
             this.label1.Text = "Sistema de Alquiler de Autos";
             // 
@@ -114,9 +117,10 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Mongolian Baiti", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(104, 225);
+            this.label2.Location = new System.Drawing.Point(104, 181);
+            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(274, 31);
+            this.label2.Size = new System.Drawing.Size(219, 25);
             this.label2.TabIndex = 3;
             this.label2.Text = "(1) Alta de vehiculos.";
             // 
@@ -124,9 +128,10 @@
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Mongolian Baiti", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(104, 299);
+            this.label3.Location = new System.Drawing.Point(104, 241);
+            this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(261, 31);
+            this.label3.Size = new System.Drawing.Size(210, 25);
             this.label3.TabIndex = 4;
             this.label3.Text = "(2) Alta de choferes.";
             // 
@@ -134,9 +139,10 @@
             // 
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Mongolian Baiti", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(104, 379);
+            this.label4.Location = new System.Drawing.Point(104, 306);
+            this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(272, 31);
+            this.label4.Size = new System.Drawing.Size(218, 25);
             this.label4.TabIndex = 5;
             this.label4.Text = "(3) Registrar alquiler.";
             // 
@@ -144,9 +150,10 @@
             // 
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Mongolian Baiti", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(483, 225);
+            this.label5.Location = new System.Drawing.Point(388, 181);
+            this.label5.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(272, 31);
+            this.label5.Size = new System.Drawing.Size(218, 25);
             this.label5.TabIndex = 6;
             this.label5.Text = "(4) Registrar alquiler.";
             // 
@@ -154,9 +161,10 @@
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Mongolian Baiti", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(483, 299);
+            this.label6.Location = new System.Drawing.Point(388, 241);
+            this.label6.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(198, 31);
+            this.label6.Size = new System.Drawing.Size(158, 25);
             this.label6.TabIndex = 7;
             this.label6.Text = "(5) Ver cobros.";
             // 
@@ -164,17 +172,18 @@
             // 
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Mongolian Baiti", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(483, 379);
+            this.label7.Location = new System.Drawing.Point(388, 306);
+            this.label7.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(291, 31);
+            this.label7.Size = new System.Drawing.Size(232, 25);
             this.label7.TabIndex = 8;
             this.label7.Text = "(6) Flota de Vehículos.";
             // 
             // Form1
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(892, 543);
+            this.ClientSize = new System.Drawing.Size(721, 441);
             this.Controls.Add(this.label7);
             this.Controls.Add(this.label6);
             this.Controls.Add(this.label5);
@@ -183,7 +192,9 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.menuStrip1);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MainMenuStrip = this.menuStrip1;
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "Form1";
             this.Text = "Sistema De Alquiler ";
             this.menuStrip1.ResumeLayout(false);
