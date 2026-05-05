@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmVehiculos));
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
@@ -44,9 +45,10 @@
             this.label1.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.label1.Font = new System.Drawing.Font("Mongolian Baiti", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.label1.Location = new System.Drawing.Point(91, 28);
+            this.label1.Location = new System.Drawing.Point(68, 23);
+            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(302, 45);
+            this.label1.Size = new System.Drawing.Size(240, 36);
             this.label1.TabIndex = 0;
             this.label1.Text = "Alta de vehiculos";
             // 
@@ -56,9 +58,10 @@
             this.label2.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.label2.Font = new System.Drawing.Font("Mongolian Baiti", 19.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.label2.Location = new System.Drawing.Point(34, 200);
+            this.label2.Location = new System.Drawing.Point(26, 162);
+            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(134, 38);
+            this.label2.Size = new System.Drawing.Size(111, 31);
             this.label2.TabIndex = 1;
             this.label2.Text = "Patente: ";
             // 
@@ -68,9 +71,10 @@
             this.label3.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.label3.Font = new System.Drawing.Font("Mongolian Baiti", 19.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.label3.Location = new System.Drawing.Point(34, 132);
+            this.label3.Location = new System.Drawing.Point(26, 107);
+            this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(121, 38);
+            this.label3.Size = new System.Drawing.Size(99, 31);
             this.label3.TabIndex = 2;
             this.label3.Text = "Marca: ";
             // 
@@ -80,9 +84,10 @@
             this.label4.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.label4.Font = new System.Drawing.Font("Mongolian Baiti", 19.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.label4.Location = new System.Drawing.Point(34, 262);
+            this.label4.Location = new System.Drawing.Point(26, 213);
+            this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(202, 38);
+            this.label4.Size = new System.Drawing.Size(165, 31);
             this.label4.TabIndex = 3;
             this.label4.Text = "Nro. Seguro: ";
             // 
@@ -90,9 +95,10 @@
             // 
             this.btnGuardarV.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
             this.btnGuardarV.Font = new System.Drawing.Font("Mongolian Baiti", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnGuardarV.Location = new System.Drawing.Point(175, 355);
+            this.btnGuardarV.Location = new System.Drawing.Point(131, 288);
+            this.btnGuardarV.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnGuardarV.Name = "btnGuardarV";
-            this.btnGuardarV.Size = new System.Drawing.Size(257, 52);
+            this.btnGuardarV.Size = new System.Drawing.Size(193, 42);
             this.btnGuardarV.TabIndex = 4;
             this.btnGuardarV.Text = "Guardar Vehiculo";
             this.btnGuardarV.UseVisualStyleBackColor = false;
@@ -102,35 +108,38 @@
             // 
             this.txtPatente.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.txtPatente.Font = new System.Drawing.Font("Mongolian Baiti", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtPatente.Location = new System.Drawing.Point(233, 199);
+            this.txtPatente.Location = new System.Drawing.Point(175, 162);
+            this.txtPatente.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtPatente.Name = "txtPatente";
-            this.txtPatente.Size = new System.Drawing.Size(199, 39);
+            this.txtPatente.Size = new System.Drawing.Size(150, 32);
             this.txtPatente.TabIndex = 6;
             // 
             // txtmarca
             // 
             this.txtmarca.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.txtmarca.Font = new System.Drawing.Font("Mongolian Baiti", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtmarca.Location = new System.Drawing.Point(233, 131);
+            this.txtmarca.Location = new System.Drawing.Point(175, 106);
+            this.txtmarca.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtmarca.Name = "txtmarca";
-            this.txtmarca.Size = new System.Drawing.Size(199, 39);
+            this.txtmarca.Size = new System.Drawing.Size(150, 32);
             this.txtmarca.TabIndex = 7;
             // 
             // txtnroseguro
             // 
             this.txtnroseguro.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.txtnroseguro.Font = new System.Drawing.Font("Mongolian Baiti", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtnroseguro.Location = new System.Drawing.Point(256, 261);
+            this.txtnroseguro.Location = new System.Drawing.Point(192, 212);
+            this.txtnroseguro.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtnroseguro.Name = "txtnroseguro";
-            this.txtnroseguro.Size = new System.Drawing.Size(176, 39);
+            this.txtnroseguro.Size = new System.Drawing.Size(133, 32);
             this.txtnroseguro.TabIndex = 8;
             // 
             // frmVehiculos
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
-            this.ClientSize = new System.Drawing.Size(477, 450);
+            this.ClientSize = new System.Drawing.Size(358, 366);
             this.Controls.Add(this.txtnroseguro);
             this.Controls.Add(this.txtmarca);
             this.Controls.Add(this.txtPatente);
@@ -139,6 +148,8 @@
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "frmVehiculos";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Vehiculos";

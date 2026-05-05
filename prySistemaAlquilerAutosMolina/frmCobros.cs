@@ -16,5 +16,10 @@ namespace prySistemaAlquilerAutosMolina
         {
             InitializeComponent();
         }
+
+        private void frmCobros_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
